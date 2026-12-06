@@ -1,0 +1,8 @@
+streamlit>=1.40
+google-genai>=1.0
+python-dotenv>=1.0
+pandas>=2.0
+plotly>=5.0
+gTTS>=2.5
+qrcode[pil]>=7.4
+Pillow>=10.0
